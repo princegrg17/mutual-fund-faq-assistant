@@ -4,7 +4,7 @@
     "url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
     "status": "ok",
     "fetched_at": "2026-12-16",
-    "chars": 609556,
+    "chars": 609571,
     "html_file": "hdfc-mid-cap-direct-growth.html"
   },
   "nj-flexi-cap-direct-growth": {
@@ -12,7 +12,7 @@
     "url": "https://groww.in/mutual-funds/nj-flexi-cap-fund-direct-growth",
     "status": "ok",
     "fetched_at": "2026-12-16",
-    "chars": 467993,
+    "chars": 468140,
     "html_file": "nj-flexi-cap-direct-growth.html"
   },
   "jm-multi-strategy-direct-growth": {
@@ -20,7 +20,7 @@
     "url": "https://groww.in/mutual-funds/jm-multi-strategy-fund-direct-growth",
     "status": "ok",
     "fetched_at": "2026-12-16",
-    "chars": 617143,
+    "chars": 617158,
     "html_file": "jm-multi-strategy-direct-growth.html"
   },
   "jm-midcap-direct-growth": {
@@ -28,7 +28,7 @@
     "url": "https://groww.in/mutual-funds/jm-midcap-fund-direct-growth",
     "status": "ok",
     "fetched_at": "2026-12-16",
-    "chars": 564622,
+    "chars": 564617,
     "html_file": "jm-midcap-direct-growth.html"
   },
   "lic-mutual-fund-amc": {
@@ -36,7 +36,7 @@
     "url": "https://groww.in/mutual-funds/amc/lic-mutual-funds",
     "status": "ok",
     "fetched_at": "2026-12-16",
-    "chars": 279003,
+    "chars": 279021,
     "html_file": "lic-mutual-fund-amc.html"
   }
 }
